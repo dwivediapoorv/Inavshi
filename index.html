@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inavshi — Custom printed mugs, one or a thousand</title>
+  <meta name="description" content="Inavshi prints custom mugs with your photos, names and logos. Order a single gift mug or bulk mugs for your company, café or event." />
+  <meta property="og:title" content="Inavshi — Custom printed mugs" />
+  <meta property="og:description" content="Your photo, name or logo printed on a mug. Single gifts and bulk orders." />
+  <meta name="theme-color" content="#FFC21A" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Inavshi home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 9h20v18a6 6 0 0 1-6 6h-8a6 6 0 0 1-6-6z" fill="#FF3E8A"/><path d="M27 13h3a5 5 0 0 1 0 10h-3" fill="none" stroke="#2A0E4A" stroke-width="3.5"/><circle cx="17" cy="20" r="4" fill="#FFC21A"/></svg>
+      <span>inavshi</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#studio">Design yours</a></li>
+        <li><a href="#orders">Single &amp; bulk</a></li>
+        <li><a href="#mugs">Mugs</a></li>
+        <li><a href="#order" class="nav-cta">Order now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          <span class="line">Your mug.</span>
+          <span class="line">Your print.</span>
+          <span class="line">Your way.</span>
+        </h1>
+        <p class="hero-sub">Photos, names, inside jokes and company logos, printed all the way around a mug that survives the dishwasher. Order one as a gift or a thousand for your team.</p>
+        <div class="hero-actions">
+          <a href="#studio" class="btn btn-ink">Design a mug</a>
+          <a href="#order" class="btn btn-line">Get a bulk quote</a>
+        </div>
+      </div>
+
+      <div class="hero-mug" aria-hidden="true">
+        <div class="burst"></div>
+        <svg class="mug mug-hero" viewBox="0 0 330 300">
+          <defs>
+            <clipPath id="heroBody"><path d="M40 40H240V248Q240 272 216 272H64Q40 272 40 248Z"/></clipPath>
+            <linearGradient id="shade" x1="0" x2="1">
+              <stop offset="0" stop-color="#000" stop-opacity=".28"/>
+              <stop offset=".22" stop-color="#fff" stop-opacity=".35"/>
+              <stop offset=".4" stop-color="#fff" stop-opacity="0"/>
+              <stop offset=".8" stop-color="#000" stop-opacity=".05"/>
+              <stop offset="1" stop-color="#000" stop-opacity=".32"/>
+            </linearGradient>
+            <g id="heroTile">
+              <rect width="200" height="240" fill="#FFFFFF"/>
+              <circle cx="30" cy="70" r="22" fill="#FF3E8A"/>
+              <rect x="70" y="40" width="40" height="40" rx="6" fill="#2B4BFF" transform="rotate(18 90 60)"/>
+              <path d="M130 70l10-22 10 22 22 4-16 15 4 22-20-11-20 11 4-22-16-15z" fill="#FFC21A"/>
+              <path d="M8 200q16-22 32 0t32 0 32 0 32 0 32 0 32 0" fill="none" stroke="#22D3A0" stroke-width="9" stroke-linecap="round"/>
+              <text x="100" y="160" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="40" fill="#2A0E4A">hello!</text>
+              <circle cx="175" cy="225" r="10" fill="#FF3E8A"/>
+            </g>
+          </defs>
+          <path d="M240 92c72 0 72 118 0 118" fill="none" class="handle" stroke-width="24" stroke-linecap="round"/>
+          <path d="M40 40H240V248Q240 272 216 272H64Q40 272 40 248Z" class="body"/>
+          <g clip-path="url(#heroBody)">
+            <g class="print-strip">
+              <use href="#heroTile" x="40" y="40"/>
+              <use href="#heroTile" x="240" y="40"/>
+            </g>
+            <rect x="40" y="40" width="200" height="240" fill="url(#shade)"/>
+          </g>
+          <ellipse cx="140" cy="40" rx="100" ry="13" class="rim"/>
+          <ellipse cx="140" cy="42" rx="88" ry="8" fill="#5a2a1a"/>
+          <path class="steam" d="M110 20c-10-12 10-18 0-32"/>
+          <path class="steam s2" d="M140 18c-10-12 10-18 0-32"/>
+          <path class="steam s3" d="M170 20c-10-12 10-18 0-32"/>
+        </svg>
+        <p class="hero-tag">Full 360° wrap print</p>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Birthday gifts</span><span>Company swag</span><span>Wedding favours</span><span>Café merch</span><span>Couple mugs</span><span>Event giveaways</span><span>Teacher's day</span><span>Diwali hampers</span>
+        <span>Birthday gifts</span><span>Company swag</span><span>Wedding favours</span><span>Café merch</span><span>Couple mugs</span><span>Event giveaways</span><span>Teacher's day</span><span>Diwali hampers</span>
+      </div>
+    </div>
+
+    <!-- STUDIO -->
+    <section class="studio" id="studio" aria-labelledby="studio-title">
+      <div class="studio-head">
+        <h2 id="studio-title">Try it on a mug</h2>
+        <p>Type a name, pick colours, and see it right away. When you order, we'll send you a proper proof before printing.</p>
+      </div>
+
+      <div class="studio-grid">
+        <div class="studio-stage" id="stage">
+          <svg class="mug mug-studio" viewBox="0 0 330 300" role="img" aria-labelledby="mugDesc">
+            <title id="mugDesc">Preview of your custom mug</title>
+            <defs>
+              <clipPath id="studioBody"><path d="M40 40H240V248Q240 272 216 272H64Q40 272 40 248Z"/></clipPath>
+              <pattern id="pat-confetti" width="50" height="50" patternUnits="userSpaceOnUse">
+                <circle cx="10" cy="12" r="5" fill="#FF3E8A"/><rect x="30" y="8" width="10" height="10" fill="#2B4BFF" transform="rotate(25 35 13)"/><circle cx="38" cy="38" r="4" fill="#22D3A0"/><rect x="8" y="34" width="12" height="5" rx="2" fill="#FFC21A" transform="rotate(-30 14 36)"/>
+              </pattern>
+              <pattern id="pat-stripes" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                <rect width="14" height="28" fill="#FFC21A"/><rect x="14" width="14" height="28" fill="#FF3E8A"/>
+              </pattern>
+              <pattern id="pat-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+                <circle cx="12" cy="12" r="5" fill="#2B4BFF"/>
+              </pattern>
+            </defs>
+            <path d="M240 92c72 0 72 118 0 118" fill="none" class="handle" id="sHandle" stroke-width="24" stroke-linecap="round"/>
+            <path d="M40 40H240V248Q240 272 216 272H64Q40 272 40 248Z" id="sBody" fill="#FFFFFF"/>
+            <g clip-path="url(#studioBody)">
+              <rect id="sPattern" x="40" y="62" width="200" height="186" fill="url(#pat-confetti)"/>
+              <rect id="sPlate" x="58" y="122" width="164" height="68" rx="34" fill="#FFFFFF"/>
+              <text id="sText" x="140" y="168" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="34" fill="#2A0E4A">Aarav</text>
+              <rect x="40" y="40" width="200" height="240" fill="url(#shade)"/>
+            </g>
+            <ellipse cx="140" cy="40" rx="100" ry="13" id="sRim" fill="#FFFFFF" stroke="#2A0E4A" stroke-width="3"/>
+            <ellipse cx="140" cy="42" rx="88" ry="8" id="sInside" fill="#ececf3"/>
+          </svg>
+        </div>
+
+        <form class="studio-controls" id="studioForm" onsubmit="return false">
+          <label class="field">
+            <span>Text on the mug</span>
+            <input type="text" id="inText" maxlength="24" value="Aarav" autocomplete="off" />
+          </label>
+
+          <fieldset class="field">
+            <legend>Mug colour</legend>
+            <div class="swatches" data-target="mug">
+              <button type="button" class="sw is-on" style="--c:#FFFFFF" data-v="#FFFFFF" aria-label="White" aria-pressed="true"></button>
+              <button type="button" class="sw" style="--c:#2A0E4A" data-v="#2A0E4A" aria-label="Plum" aria-pressed="false"></button>
+              <button type="button" class="sw" style="--c:#FF3E8A" data-v="#FF3E8A" aria-label="Pink" aria-pressed="false"></button>
+              <button type="button" class="sw" style="--c:#2B4BFF" data-v="#2B4BFF" aria-label="Blue" aria-pressed="false"></button>
+              <button type="button" class="sw" style="--c:#22D3A0" data-v="#22D3A0" aria-label="Mint" aria-pressed="false"></button>
+              <button type="button" class="sw" style="--c:#FFC21A" data-v="#FFC21A" aria-label="Yellow" aria-pressed="false"></button>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Print pattern</legend>
+            <div class="chips" data-target="pattern">
+              <button type="button" class="chip is-on" data-v="confetti" aria-pressed="true">Confetti</button>
+              <button type="button" class="chip" data-v="stripes" aria-pressed="false">Stripes</button>
+              <button type="button" class="chip" data-v="dots" aria-pressed="false">Dots</button>
+              <button type="button" class="chip" data-v="none" aria-pressed="false">Plain</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Text colour</legend>
+            <div class="swatches" data-target="text">
+              <button type="button" class="sw is-on" style="--c:#2A0E4A" data-v="#2A0E4A" aria-label="Plum" aria-pressed="true"></button>
+              <button type="button" class="sw" style="--c:#FF3E8A" data-v="#FF3E8A" aria-label="Pink" aria-pressed="false"></button>
+              <button type="button" class="sw" style="--c:#2B4BFF" data-v="#2B4BFF" aria-label="Blue" aria-pressed="false"></button>
+              <button type="button" class="sw" style="--c:#FFFFFF" data-v="#FFFFFF" aria-label="White" aria-pressed="false"></button>
+            </div>
+          </fieldset>
+
+          <button type="button" class="btn btn-pink" id="useDesign">Order this design</button>
+          <p class="hint">Want a photo or logo instead? Mention it in the order form and send the file on email or WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- SINGLE & BULK -->
+    <section class="orders" id="orders" aria-labelledby="orders-title">
+      <h2 id="orders-title" class="sr-only">Single and bulk orders</h2>
+      <article class="order-side single">
+        <h3>Just one</h3>
+        <p class="big">A gift that has their name on it.</p>
+        <ul>
+          <li>No minimum: order a single mug</li>
+          <li>Your photo, text or our ready designs</li>
+          <li>Digital proof before we print</li>
+          <li>Packed safely in a gift box</li>
+        </ul>
+        <a href="#order" class="btn btn-ink" data-type="Single">Order one mug</a>
+      </article>
+      <article class="order-side bulk">
+        <h3>By the box</h3>
+        <p class="big">Your logo on every desk in the office.</p>
+        <ul>
+          <li>Better prices as quantity grows</li>
+          <li>Different names on each mug, same design</li>
+          <li>Brand colour matching</li>
+          <li>Delivered to one address or many</li>
+        </ul>
+        <a href="#order" class="btn btn-yellow" data-type="Bulk">Get a bulk quote</a>
+      </article>
+    </section>
+
+    <!-- MUG RANGE -->
+    <section class="range" id="mugs" aria-labelledby="mugs-title">
+      <h2 id="mugs-title">Pick your mug</h2>
+      <div class="range-list">
+        <div class="range-item" style="--bg:#FFC21A">
+          <div class="mini"><span class="mini-mug" style="--m:#ffffff"></span></div>
+          <h3>Classic 11 oz</h3>
+          <p>White ceramic, glossy finish. The everyday mug, and the one most people pick.</p>
+        </div>
+        <div class="range-item" style="--bg:#22D3A0">
+          <div class="mini"><span class="mini-mug tall" style="--m:#ffffff"></span></div>
+          <h3>Big 15 oz</h3>
+          <p>Taller, for the friend who needs a lot of chai to start the day.</p>
+        </div>
+        <div class="range-item" style="--bg:#FF3E8A">
+          <div class="mini"><span class="mini-mug magic" style="--m:#2A0E4A"></span></div>
+          <h3>Magic mug</h3>
+          <p>Black when cold. Pour something hot and your print appears.</p>
+        </div>
+        <div class="range-item" style="--bg:#2B4BFF">
+          <div class="mini"><span class="mini-mug inner" style="--m:#ffffff"></span></div>
+          <h3>Colour inside</h3>
+          <p>White outside with a coloured handle and inside. Pink, blue, yellow and more.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS (real sequence) -->
+    <section class="steps" aria-labelledby="steps-title">
+      <h2 id="steps-title">From idea to your table</h2>
+      <ol>
+        <li><strong>Send your design</strong><span>A photo, a name, a logo or just an idea.</span></li>
+        <li><strong>Approve the proof</strong><span>We show you exactly how it'll look.</span></li>
+        <li><strong>We print</strong><span>Sublimation printing that won't peel or fade.</span></li>
+        <li><strong>It arrives</strong><span>Bubble-wrapped and boxed, at your door.</span></li>
+      </ol>
+    </section>
+
+    <!-- ORDER FORM -->
+    <section class="order" id="order" aria-labelledby="order-title">
+      <div class="order-copy">
+        <h2 id="order-title">Tell us what you need</h2>
+        <p>Fill this in and your email app opens with the order ready to send. We reply with a proof and price, usually the same day.</p>
+        <div class="contact-lines">
+          <a id="mailLink" href="mailto:hello@inavshi.com">hello@inavshi.com</a>
+          <a id="waLink" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+
+      <form class="order-form" id="orderForm" novalidate>
+        <div class="toggle" role="radiogroup" aria-label="Order type">
+          <label><input type="radio" name="type" value="Single" checked /><span>Single</span></label>
+          <label><input type="radio" name="type" value="Bulk" /><span>Bulk</span></label>
+        </div>
+        <label class="field"><span>Your name</span><input name="name" required autocomplete="name" /></label>
+        <label class="field"><span>Phone or WhatsApp</span><input name="phone" type="tel" required autocomplete="tel" /></label>
+        <div class="row">
+          <label class="field"><span>Mug</span>
+            <select name="mug">
+              <option>Classic 11 oz</option><option>Big 15 oz</option><option>Magic mug</option><option>Colour inside</option><option>Not sure yet</option>
+            </select>
+          </label>
+          <label class="field"><span>How many</span><input name="qty" type="number" min="1" value="1" inputmode="numeric" /></label>
+        </div>
+        <label class="field"><span>Your design idea</span><textarea name="details" rows="4" placeholder="E.g. our wedding photo with 'Riya & Kabir, 14.02' underneath"></textarea></label>
+        <button class="btn btn-pink btn-full" type="submit">Send order</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="foot-word" aria-hidden="true">inavshi</p>
+    <p>Custom printed mugs, made in India. © <span id="year">2026</span> Inavshi.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
