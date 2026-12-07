@@ -155,11 +155,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
   background-image: radial-gradient(var(--plum) 1.5px, transparent 1.6px); background-size: 22px 22px;
 }
 .mug-studio { filter: drop-shadow(8px 10px 0 var(--plum)); transition: transform .4s var(--ease-pop); }
-.mug-studio #sBody, .mug-studio #sHandle { transition: fill .3s, stroke .3s; }
+.mug-studio .s-body, .mug-studio #sHandle { transition: fill .3s, stroke .3s; }
 .mug-studio.bump { animation: bump .45s var(--ease-pop); }
 @keyframes bump { 40% { transform: scale(1.06) rotate(-3deg); } }
 #sHandle { stroke: #FFFFFF; }
-#sBody { stroke: var(--plum); stroke-width: 3; }
+.mug-studio .s-body { stroke: var(--plum); stroke-width: 3; }
 
 .studio-controls { display: grid; gap: 1.5rem; }
 .field { display: grid; gap: .45rem; border: 0; padding: 0; margin: 0; min-width: 0; }
@@ -219,6 +219,24 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .mini-mug.inner { box-shadow: inset 0 10px 0 var(--pink); }
 .mini-mug.inner::after { border-color: var(--pink); }
 .range-item:hover .mini-mug { transform: rotate(-8deg) scale(1.08); }
+.range-sub { margin-top: clamp(3rem, 6vw, 5rem); font-size: var(--step-2); }
+
+.mini-bottle {
+  position: relative; width: 24%; height: 56%; margin-top: 10%; background: var(--m);
+  border: 3px solid var(--plum); border-radius: 14px 14px 12px 12px;
+  background-image: repeating-linear-gradient(-35deg, transparent 0 10px, rgba(255, 62, 138, .55) 10px 16px);
+  transition: transform .4s var(--ease-pop);
+}
+.mini-bottle::before { /* cap */
+  content: ""; position: absolute; left: 50%; bottom: 100%; translate: -50% -2px;
+  width: 64%; height: 18%; background: var(--plum); border-radius: 6px 6px 2px 2px;
+}
+.mini-bottle.flask { width: 26%; border-radius: 10px; background-image: linear-gradient(transparent 35%, var(--sun) 35% 65%, transparent 65%); }
+.mini-bottle.flask::before { width: 80%; height: 14%; }
+.mini-bottle.sport { width: 22%; height: 60%; background-image: repeating-radial-gradient(circle at 50% 50%, transparent 0 6px, rgba(43, 75, 255, .45) 6px 9px); }
+.mini-bottle.sport::before { width: 40%; height: 22%; border-radius: 10px 10px 2px 2px; }
+.mini-bottle.kids { width: 26%; height: 42%; background-image: radial-gradient(var(--mint) 4px, transparent 5px); background-size: 14px 14px; }
+.range-item:hover .mini-bottle { transform: rotate(8deg) scale(1.08); }
 
 /* Steps (real sequence) */
 .steps { background: var(--plum); color: var(--white); padding: clamp(3.5rem, 8vw, 7rem) var(--edge); }
